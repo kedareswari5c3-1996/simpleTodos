@@ -1,0 +1,46 @@
+/* Write your CSS here */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ffc2a0;
+}
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #ffffff;
+  width: 98%;
+  padding: 24px;
+  padding-top: 48px;
+  padding-bottom: 48px;
+  max-width: 1110px;
+}
+@media screen and (min-width: 768px) {
+  .card-container {
+    padding: 48px;
+    margin-top: 96px;
+    margin-bottom: 96px;
+  }
+}
+.heading {
+  font-family: Roboto;
+  font-size: 32px;
+  color: #ff8542;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+@media screen and (min-width: 768px) {
+  .heading {
+    margin-top: 32px;
+    font-size: 48px;
+    margin-bottom: 48px;
+  }
+}
+.todosList-container {
+  padding-left: 0px;
+}
